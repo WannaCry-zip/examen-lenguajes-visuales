@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\migrations\\20250920002423_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\migrations\\20250920002423_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\dtos\\pedidodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\dtos\\pedidodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\dtos\\categoriadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\dtos\\categoriadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\dtos\\productodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\dtos\\productodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|c:\\users\\user\\onedrive\\escritorio\\examen\\tiendaapi\\tiendaapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF8B8-4EAB-445B-B4A7-D3C9B7C186C4}|TiendaAPI\\TiendaAPI.csproj|solutionrelative:tiendaapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Program.cs",
+              "RelativeToolTip": "TiendaAPI\\Program.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAuwGIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:04:24.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "TiendaAPI\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:03:59.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "TiendaAPI\\Controllers\\PedidosController.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAcwP0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:01:56.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TiendaAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwD0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:57:02.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250920002423_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Migrations\\20250920002423_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Migrations\\20250920002423_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Migrations\\20250920002423_InitialCreate.cs",
+              "RelativeToolTip": "TiendaAPI\\Migrations\\20250920002423_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:24:23.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "TiendaAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\appsettings.json",
+              "RelativeToolTip": "TiendaAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-19T23:44:34.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "TiendaAPI\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowKoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:01:27.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "TiendaAPI\\Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:00:04.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TiendaAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:59:36.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "TiendaAPI\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwEcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:58:32.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Services\\TokenService.cs",
+              "RelativeToolTip": "TiendaAPI\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwB4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:58:05.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Services\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Services\\ITokenService.cs",
+              "RelativeToolTip": "TiendaAPI\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:57:45.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PedidoDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\DTOs\\PedidoDtos.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\DTOs\\PedidoDtos.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\DTOs\\PedidoDtos.cs",
+              "RelativeToolTip": "TiendaAPI\\DTOs\\PedidoDtos.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA3wBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:52:13.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoriaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\DTOs\\CategoriaDtos.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\DTOs\\CategoriaDtos.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\DTOs\\CategoriaDtos.cs",
+              "RelativeToolTip": "TiendaAPI\\DTOs\\CategoriaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:51:42.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductoDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\DTOs\\ProductoDtos.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\DTOs\\ProductoDtos.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\DTOs\\ProductoDtos.cs",
+              "RelativeToolTip": "TiendaAPI\\DTOs\\ProductoDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:50:20.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "TiendaAPI\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:49:50.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DetallePedido.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\DetallePedido.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Models\\DetallePedido.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\DetallePedido.cs",
+              "RelativeToolTip": "TiendaAPI\\Models\\DetallePedido.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:49:21.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\Pedido.cs",
+              "RelativeToolTip": "TiendaAPI\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:48:53.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\Producto.cs",
+              "RelativeToolTip": "TiendaAPI\\Models\\Producto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:46:36.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\Categoria.cs",
+              "RelativeToolTip": "TiendaAPI\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:45:50.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "TiendaAPI\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Examen\\TiendaAPI\\TiendaAPI\\Models\\Usuario.cs",
+              "RelativeToolTip": "TiendaAPI\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T23:34:47.797Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
